@@ -1,10 +1,11 @@
 {
-  "dateLabel": "12月8日",
-  "newCount": 12,
+  "dateLabel": "12月9日",
+  "newCount": 16,
   "newBySector": {
-    "商社・事業会社": 9,
-    "VC": 3
+    "PE": 2,
+    "商社・事業会社": 10,
+    "VC": 4
   },
-  "totalCount": 227,
-  "updatedAtDisplay": "2026/12/08 16:29"
+  "totalCount": 230,
+  "updatedAtDisplay": "2026/12/09 15:32"
 }
