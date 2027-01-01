@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T11:20:21+09:00",
-  "updatedAtDisplay": "2026/12/31 11:20",
-  "windowStart": "2026-12-02",
-  "windowEnd": "2026-12-31",
+  "updatedAt": "2027-01-01T11:32:50+09:00",
+  "updatedAtDisplay": "2027/01/01 11:32",
+  "windowStart": "2026-12-03",
+  "windowEnd": "2027-01-01",
   "deals": [
     {
       "date": "2026-12-30",
@@ -3315,114 +3315,6 @@
       "summary": "業務遂行AI基盤Kasanare。GB・KDDIからシリーズA一次クローズ、額は非公開",
       "insight": "独自のセマンティックデータ管理が差別化。KDDI販路で実装が加速",
       "url": "https://prtimes.jp/main/html/rd/p/000000117.000114769.html"
-    },
-    {
-      "date": "2026-12-02",
-      "sector": "商社・事業会社",
-      "buyer": "三井物産",
-      "target": "Companhia de Gás da Bahia（Bahiagas、ブラジル）",
-      "amount": "約350億円",
-      "industry": "エネルギー",
-      "dealType": "追加出資（経済持分41.5%→83.0%）",
-      "summary": "ブラジル・バイーア州のガス配給会社株を追加取得し持分83%へ",
-      "insight": "移行燃料の配給網に厚み。規制事業で安定収益と経営関与を確保",
-      "url": "https://www.mitsui.com/jp/ja/release/2026/1254646_15330.html"
-    },
-    {
-      "date": "2026-12-02",
-      "sector": "商社・事業会社",
-      "buyer": "東宝（Toho International）",
-      "target": "Strangely Compelling Multimedia（米）",
-      "amount": "非公開",
-      "industry": "その他",
-      "dealType": "株式取得（完全子会社化）",
-      "summary": "米子会社経由でローカライズ支援のSCMを完全子会社化",
-      "insight": "IP輸出の隘路は現地化。機能買収でバリューチェーンを内製化",
-      "url": "https://maonline.jp/news/20261202a"
-    },
-    {
-      "date": "2026-12-02",
-      "sector": "商社・事業会社",
-      "buyer": "東京建物",
-      "target": "三井物産ロジスティクス・パートナーズ（JLF運用会社）",
-      "amount": "非公開",
-      "industry": "建設・不動産",
-      "dealType": "株式取得（30%）・スポンサー参画",
-      "summary": "三井住友信託銀とケネディクスからJLF運用会社株30%を取得",
-      "insight": "REIT運用会社への出資は物流開発の出口確保。将来50%の含み",
-      "url": "https://www.nihon-ma.co.jp/news/20261202_8804-17/"
-    },
-    {
-      "date": "2026-12-02",
-      "sector": "商社・事業会社",
-      "buyer": "福州福裕橡塑工業（中）※売手＝豊田合成",
-      "target": "豊田合成（佛山）橡塑の自動車用ゴム部品事業",
-      "amount": "5,400万元（約11億9,000万円）",
-      "industry": "製造",
-      "dealType": "事業譲渡（新設会社化後の持分譲渡）",
-      "summary": "豊田合成が中国・佛山のゴム部品事業を現地企業へ譲渡",
-      "insight": "中国事業の収益構造改革。現地パートナーを出口に据えた設計",
-      "url": "https://www.nihon-ma.co.jp/news/20261202_7282-22/"
-    },
-    {
-      "date": "2026-12-02",
-      "sector": "商社・事業会社",
-      "buyer": "パンチ工業",
-      "target": "ロボットバンク",
-      "amount": "2億円（議決権2.78%）",
-      "industry": "製造",
-      "dealType": "資本業務提携（第三者割当引受）",
-      "summary": "ロボットバンクへ出資しFA事業で資本業務提携、搬送ロボを実証",
-      "insight": "少額出資で自社工場を実証の場に。物理AI実装への先行投資",
-      "url": "https://www.nihon-ma.co.jp/news/20261202_6165-6/"
-    },
-    {
-      "date": "2026-12-02",
-      "sector": "VC",
-      "buyer": "グローバル・ブレイン（リード／9号ファンド）、RICOH Innovation Fund、ジェネシア・ベンチャーズ ほか",
-      "target": "Entaar",
-      "amount": "約14億円",
-      "industry": "IT・ソフトウェア",
-      "dealType": "シリーズA",
-      "summary": "AIネイティブIT総合商社。増資と銀行融資で約14億円、累計約16億円に",
-      "insight": "商材流通の粗利は薄い。AIマッチングで在庫を持たない構造が勝負所",
-      "url": "https://prtimes.jp/main/html/rd/p/000000034.000143654.html"
-    },
-    {
-      "date": "2026-12-02",
-      "sector": "VC",
-      "buyer": "ALL STAR SAAS FUND（リード）、SBIインベストメント、かんぽNEXTパートナーズ、三菱UFJイノベーション・パートナーズ",
-      "target": "MNTSQ",
-      "amount": "11.2億円",
-      "industry": "IT・ソフトウェア",
-      "dealType": "追加ラウンド（シリーズB後）",
-      "summary": "契約ライフサイクル管理CLM。GRC領域拡大と海外展開へ11.2億円を調達",
-      "insight": "法務SaaSからGRC基盤へ拡張。大手法律事務所連携が参入障壁になる",
-      "url": "https://prtimes.jp/main/html/rd/p/000000123.000050130.html"
-    },
-    {
-      "date": "2026-12-02",
-      "sector": "VC",
-      "buyer": "MIXI",
-      "target": "TVT",
-      "amount": "2億円",
-      "industry": "IT・ソフトウェア",
-      "dealType": "第三者割当増資",
-      "summary": "『Ratatan』開発のインディーゲームスタジオ。MIXIから2億円を調達",
-      "insight": "ゲーム単体でなくIP展開前提のCVC出資。事業提携余地が実質的主眼",
-      "url": "https://prtimes.jp/main/html/rd/p/000000015.000099706.html"
-    },
-    {
-      "date": "2026-12-02",
-      "sector": "VC",
-      "buyer": "パートナーズファンド、ビジョンインキュベイト、J-Origin Asia Fund I、三菱総合研究所",
-      "target": "ムービーズ",
-      "amount": "3.8億円",
-      "industry": "その他",
-      "dealType": "J-KISS型新株予約権（シード）",
-      "summary": "金沢大発ロボタクシー。レベル4開発と米国進出へ3.8億円を調達",
-      "insight": "自動運転は資本集約型。3.8億円はPoC規模で次の大型調達が前提",
-      "url": "https://prtimes.jp/main/html/rd/p/000000033.000162379.html"
     }
   ]
 }
